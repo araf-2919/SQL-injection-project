@@ -16,7 +16,7 @@ Every page prints the exact SQL the server ran, so you can see how an input chan
 
 ## Run it
 
-Requires Python 3.9 or later. SQLite is built into Python, so Flask is the only dependency.
+Requires Python 3.10 or later. SQLite is built into Python, so Flask is the only dependency.
 
 ```bash
 pip install -r requirements.txt
